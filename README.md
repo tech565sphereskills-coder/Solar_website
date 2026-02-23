@@ -1,73 +1,26 @@
-# Welcome to your Lovable project
+https://solarr-zinc.netlify.app/ 
 
-## Project info
+Design System:
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Warm amber/orange primary (solar energy vibes)
+Fresh green secondary (eco-friendly)
+Space Grotesk + Plus Jakarta Sans typography
+Smooth Framer Motion animations throughout
+Custom solar gradients and shadows
 
-## How can I edit this code?
+Interactive Map: Added Leaflet map with 5 Solar-Zinc locations across Nigeria (Lagos, Abuja, Port Harcourt, Kano, Enugu) with custom solar-themed markers.
 
-There are several ways of editing your application.
+GSAP Scroll Animations: All sections have smooth reveal effects triggered on scroll.
 
-**Use Lovable**
+Attractive Navbar: Resizable header with route-based active states, animated menu icon, and glassmorphism effects.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Glassmorphism responsive navbar with active route states
+GSAP scroll-triggered animations
+Framer Motion page transitions
+Mobile-responsive design
+Footer with social links
 
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Newsletter Popup - Slides in after 15 seconds with animated gradient background, sparkle effects, and email capture
+Live Chat Widget - Floating chat bubble with bot responses, quick replies, typing indicators, and contact shortcuts
+Exit Intent Popup - Triggers when leaving page with countdown timer, 15% discount offer, and confetti animation
+Social Proof Notifications - Shows rotating activity feed (purchases, signups, quotes) with verified badge and progress bar
