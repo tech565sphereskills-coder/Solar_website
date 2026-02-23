@@ -1,0 +1,263 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Solar-inspired warm palette */
+    --background: 45 30% 98%;
+    --foreground: 30 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 30 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 10% 15%;
+
+    /* Primary: Warm Solar Amber */
+    --primary: 38 95% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Eco Green */
+    --secondary: 142 70% 40%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted: Soft cream */
+    --muted: 45 25% 94%;
+    --muted-foreground: 30 10% 40%;
+
+    /* Accent: Bright Sun Yellow */
+    --accent: 45 100% 55%;
+    --accent-foreground: 30 10% 15%;
+
+    /* Tertiary: Deep Solar Orange */
+    --tertiary: 25 95% 53%;
+    --tertiary-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 45 20% 88%;
+    --input: 45 20% 88%;
+    --ring: 38 95% 50%;
+
+    --radius: 0.75rem;
+
+    /* Custom gradients */
+    --gradient-solar: linear-gradient(135deg, hsl(45 100% 55%) 0%, hsl(38 95% 50%) 50%, hsl(25 95% 53%) 100%);
+    --gradient-eco: linear-gradient(135deg, hsl(142 70% 45%) 0%, hsl(155 70% 40%) 100%);
+    --gradient-warm: linear-gradient(180deg, hsl(45 30% 98%) 0%, hsl(45 40% 95%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(38 95% 50% / 0.1) 0%, hsl(45 100% 55% / 0.05) 50%, hsl(142 70% 40% / 0.1) 100%);
+    
+    /* Shadows */
+    --shadow-solar: 0 4px 20px -4px hsl(38 95% 50% / 0.25);
+    --shadow-card: 0 4px 24px -4px hsl(30 10% 15% / 0.08);
+    --shadow-elevated: 0 20px 40px -12px hsl(30 10% 15% / 0.15);
+
+    /* Sidebar (keeping for compatibility) */
+    --sidebar-background: 45 30% 98%;
+    --sidebar-foreground: 30 10% 40%;
+    --sidebar-primary: 38 95% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 45 40% 95%;
+    --sidebar-accent-foreground: 30 10% 15%;
+    --sidebar-border: 45 20% 88%;
+    --sidebar-ring: 38 95% 50%;
+  }
+
+  .dark {
+    --background: 30 15% 8%;
+    --foreground: 45 30% 95%;
+
+    --card: 30 15% 12%;
+    --card-foreground: 45 30% 95%;
+
+    --popover: 30 15% 12%;
+    --popover-foreground: 45 30% 95%;
+
+    --primary: 38 95% 55%;
+    --primary-foreground: 30 10% 10%;
+
+    --secondary: 142 60% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 30 15% 18%;
+    --muted-foreground: 45 20% 65%;
+
+    --accent: 45 100% 55%;
+    --accent-foreground: 30 10% 10%;
+
+    --tertiary: 25 95% 55%;
+    --tertiary-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 30 15% 20%;
+    --input: 30 15% 20%;
+    --ring: 38 95% 55%;
+
+    --sidebar-background: 30 15% 8%;
+    --sidebar-foreground: 45 30% 95%;
+    --sidebar-primary: 38 95% 55%;
+    --sidebar-primary-foreground: 30 10% 10%;
+    --sidebar-accent: 30 15% 15%;
+    --sidebar-accent-foreground: 45 30% 95%;
+    --sidebar-border: 30 15% 20%;
+    --sidebar-ring: 38 95% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+@layer components {
+  .gradient-solar {
+    background: var(--gradient-solar);
+  }
+
+  .gradient-eco {
+    background: var(--gradient-eco);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .shadow-solar {
+    box-shadow: var(--shadow-solar);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .text-gradient-solar {
+    background: var(--gradient-solar);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Sun rays animation */
+  @keyframes sun-pulse {
+    0%, 100% {
+      transform: scale(1);
+      opacity: 0.8;
+    }
+    50% {
+      transform: scale(1.1);
+      opacity: 1;
+    }
+  }
+
+  @keyframes sun-rotate {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  @keyframes shine {
+    0% {
+      background-position: -200% center;
+    }
+    100% {
+      background-position: 200% center;
+    }
+  }
+
+  .animate-sun-pulse {
+    animation: sun-pulse 3s ease-in-out infinite;
+  }
+
+  .animate-sun-rotate {
+    animation: sun-rotate 30s linear infinite;
+  }
+
+  .animate-float {
+    animation: float 4s ease-in-out infinite;
+  }
+
+  .btn-shine {
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      hsl(0 0% 100% / 0.3) 50%,
+      transparent 100%
+    );
+    background-size: 200% 100%;
+    animation: shine 3s linear infinite;
+  }
+}
+
+@layer utilities {
+  .container-solar {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
+
+/* Marquee animation for partners */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Leaflet map fixes */
+.leaflet-container {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 12px !important;
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.2) !important;
+}
+
+.leaflet-popup-content {
+  margin: 8px 12px !important;
+}
